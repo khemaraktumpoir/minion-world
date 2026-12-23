@@ -1,15 +1,9 @@
-# Dependencies
+.DS_Store
 node_modules/
-
-# Build output
+**/node_modules/
 dist/
-
-# Environment
+**/dist/
 .env
 .env.local
-
-# Logs
 *.log
-
-# OS files
 .DS_Store
